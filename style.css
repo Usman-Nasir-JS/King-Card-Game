@@ -1,0 +1,84 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: rgb(196 196 196);
+    color: black;
+    text-align: center;
+}
+
+h1{
+    margin: 20px 0px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 2.4rem;
+    font-style: oblique;
+
+}
+
+h4{
+    font-family:'Times New Roman', Times, serif;
+    font-size: small;
+    font-weight:bolder;
+    font-style: unset;
+}
+
+.setImgDiv{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 30px 0px;
+}
+
+img{
+    width: 220px;
+    height: 320px;
+    border: 2px solid black;
+}
+
+.setMessage{
+    font-size: xx-large;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+}
+
+button{
+    background-color: black;
+    color: white;
+    margin: 20px 0px;
+    padding: 14px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.4);
+    transform: translateY(-4px);
+}
+
+.setDisplayDiv{
+    display: flex;
+    justify-content: space-around;
+}
+
+.winning-count{
+    background-color: rgb(48, 163, 48);
+    padding: 0px 20px;
+    padding-top: 7px;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
+
+.loosing-count{
+    background-color: rgb(244, 45, 45);
+    padding: 5px 20px;
+    padding-top: 7px;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+}
