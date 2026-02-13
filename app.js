@@ -56,7 +56,7 @@ function cardChange(userNumber) {
 
     }
 
-}
+};
 
 
 function resetGame() {
@@ -68,4 +68,4 @@ function resetGame() {
     isFlipped = false;
     message.innerHTML = "";
 
-}
+};
